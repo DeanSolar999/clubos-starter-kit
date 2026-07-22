@@ -42,6 +42,14 @@ Claude Code 會自動依序執行每個步驟。
 - Google Workspace MCP 首次使用需完成 OAuth 授權
 - 所有路徑預設為 `/Users/dean/Downloads/Dean agent`，如有變動需調整
 
+## 最新本機環境快照
+
+目前本機 `Dean agent` 的安全備份位於 [`current-environment/2026-07-22`](current-environment/2026-07-22/)。
+
+快照包含最新的全域規則、Agent 定義、MCP 設定摘要、Agent team 文件、LINE Bot 與 YoBro scraper 可重建程式碼。
+
+基於安全考量，快照刻意排除 `.env`、cookies、token、瀏覽器狀態、`node_modules`、log 與個人資料。
+
 ## 維護
 
 每次有重大環境變更（新增 MCP、修改 CLAUDE.md、新增 Memory），更新對應檔案後 push 即可。

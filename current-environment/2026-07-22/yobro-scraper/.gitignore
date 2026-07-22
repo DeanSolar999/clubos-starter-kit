@@ -1,0 +1,12 @@
+node_modules/
+.env
+browser-state.json
+cookies.json
+localstorage.json
+logs/
+debug-*.json
+*.tsv
+*.xlsx
+latest.json
+latest-previous.json
+.playwright-mcp/

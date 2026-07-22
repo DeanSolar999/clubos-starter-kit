@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(rm -r *)",
+      "Bash(rm -fr *)",
+      "Bash(rm -R *)",
+      "Bash(rm -f *)",
+      "Bash(: >*)",
+      "Bash(truncate *)",
+      "Bash(dd *)",
+      "Bash(git push --force*)",
+      "Bash(git push -f *)",
+      "Bash(git push origin --delete*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean -f*)",
+      "Bash(git branch -D*)",
+      "Bash(git checkout .)",
+      "Bash(git checkout -- .)",
+      "Bash(git restore .)",
+      "Bash(git rebase*)",
+      "Bash(git stash drop*)",
+      "Bash(sudo *)",
+      "Bash(chmod 777 *)",
+      "Bash(chmod -R 777 *)",
+      "Bash(killall *)",
+      "Bash(diskutil erase*)",
+      "Bash(mkfs*)",
+      "Bash(reboot*)",
+      "Bash(shutdown*)",
+      "Bash(npm publish*)"
+    ],
+    "defaultMode": "bypassPermissions"
+  },
+  "model": "claude-fable-5[1m]",
+  "switchModelsOnFlag": true,
+  "effortLevel": "xhigh"
+}

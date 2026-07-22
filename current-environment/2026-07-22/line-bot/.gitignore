@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.log
+*.pdf
+*.html
+.DS_Store
+data/conversations/
+data/.DS_Store
+data/對話紀錄/
